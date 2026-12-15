@@ -1,0 +1,10 @@
+Card Serial: T-01 - Purchase Manager
+
+User Story:
+As a Purchase Manager,
+I want to view low-stock products, review purchase requests submitted by employees, approve or reject purchase requests, and search and select products,
+So that I can identify products that need replenishment, check whether each request is necessary, purchase necessary products on time, and avoid unnecessary purchases.
+
+Acceptance Criteria:
+1. The system displays product name, category, current stock and reorder level. Products below the reorder level are clearly highlighted.
+2. Each request shows request ID, product, requested quantity, requester, date and available stock.
